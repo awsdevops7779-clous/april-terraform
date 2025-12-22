@@ -14,6 +14,6 @@ module "vpc" {
   private_subnets = var.private_subnets
 
   tags = {
-    Name = "test-vpc-module"
+    Name = var.vpc_name
   }
 }
